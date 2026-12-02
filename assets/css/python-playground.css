@@ -1,0 +1,270 @@
+.python-playground {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  border: 1px solid var(--main-border-color, rgba(127, 127, 127, 0.35));
+  border-radius: 0.75rem;
+  color: var(--text-color, inherit);
+}
+
+.python-playground__label,
+.python-playground__output-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.python-playground__editor {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.85rem;
+  border: 1px solid var(--main-border-color, rgba(127, 127, 127, 0.35));
+  border-radius: 0.5rem;
+  background: var(--main-bg, transparent);
+  color: var(--text-color, inherit);
+  font: 0.95rem/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  resize: vertical;
+}
+
+.python-playground__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0.75rem 0 1rem;
+}
+
+.python-playground__controls button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.python-playground__status {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.python-playground__output {
+  min-height: 3.25rem;
+  margin: 0;
+  padding: 0.85rem;
+  overflow: auto;
+  border-radius: 0.5rem;
+  background: #171a1f;
+  color: #e6edf3;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* Dark editor styling */
+.python-playground {
+  border-color: #30363d;
+  background: #161b22;
+  color: #e6edf3;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+.python-playground__editor {
+  min-height: 9rem;
+  border-color: #30363d;
+  background: #0d1117;
+  color: #e6edf3;
+  caret-color: #58a6ff;
+  tab-size: 4;
+}
+
+.python-playground__editor:focus {
+  outline: 2px solid #1f6feb;
+  outline-offset: 1px;
+}
+
+.python-playground__output {
+  border: 1px solid #30363d;
+  background: #010409;
+  color: #c9d1d9;
+}
+
+.python-playground .CodeMirror {
+  height: auto;
+  min-height: 9rem;
+  border: 1px solid var(--main-border-color, #30363d);
+  border-radius: 0.5rem;
+  background: var(--playground-code-background, var(--highlight-bg-color, #0d1117));
+  color: var(--playground-code-color, var(--highlighter-rouge-color, #e6edf3));
+  font-family: var(--playground-code-font, ui-monospace, monospace);
+  font-size: var(--playground-code-size, 0.95rem);
+  line-height: var(--playground-code-line-height, 1.55);
+}
+
+.python-playground .CodeMirror-gutters {
+  border-right: 1px solid var(--main-border-color, #30363d);
+  background: var(--playground-code-background, var(--highlight-bg-color, #0d1117));
+}
+
+.python-playground .CodeMirror-linenumber {
+  color: #7d8590;
+}
+
+.python-playground .CodeMirror-cursor {
+  border-left-color: var(--highlighter-rouge-color, #e6edf3);
+}
+
+.python-playground .CodeMirror-selected {
+  background: rgba(56, 139, 253, 0.28);
+}
+
+.python-playground .cm-s-chirpy-code .cm-keyword {
+  color: var(--playground-keyword-color, inherit);
+  font-weight: var(--playground-keyword-weight, inherit);
+  font-style: var(--playground-keyword-style, inherit);
+}
+
+.python-playground .cm-s-chirpy-code .cm-operator {
+  color: var(--playground-operator-color, inherit);
+  font-weight: var(--playground-operator-weight, inherit);
+  font-style: var(--playground-operator-style, inherit);
+}
+
+.python-playground .cm-s-chirpy-code .cm-string {
+  color: var(--playground-string-color, inherit);
+  font-weight: var(--playground-string-weight, inherit);
+  font-style: var(--playground-string-style, inherit);
+}
+
+.python-playground .cm-s-chirpy-code .cm-number,
+.python-playground .cm-s-chirpy-code .cm-atom {
+  color: var(--playground-number-color, inherit);
+  font-weight: var(--playground-number-weight, inherit);
+  font-style: var(--playground-number-style, inherit);
+}
+
+.python-playground .cm-s-chirpy-code .cm-comment {
+  color: var(--playground-comment-color, inherit);
+  font-weight: var(--playground-comment-weight, inherit);
+  font-style: var(--playground-comment-style, inherit);
+}
+
+.python-playground .cm-s-chirpy-code .cm-def {
+  color: var(--playground-function-color, inherit);
+  font-weight: var(--playground-function-weight, inherit);
+  font-style: var(--playground-function-style, inherit);
+}
+
+.python-playground .cm-s-chirpy-code .cm-builtin {
+  color: var(--playground-builtin-color, inherit);
+  font-weight: var(--playground-builtin-weight, inherit);
+  font-style: var(--playground-builtin-style, inherit);
+}
+
+.python-playground .cm-s-chirpy-code .cm-variable,
+.python-playground .cm-s-chirpy-code .cm-variable-2 {
+  color: var(--playground-variable-color, inherit);
+  font-weight: var(--playground-variable-weight, inherit);
+  font-style: var(--playground-variable-style, inherit);
+}
+
+/* Reuse Chirpy's own fenced-code block chrome around the live editor. */
+.python-playground {
+  margin: 1.5rem 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: inherit;
+}
+
+.python-playground__figure {
+  margin: 1rem 0;
+  overflow: hidden;
+}
+
+.python-playground__figure .CodeMirror {
+  min-height: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent !important;
+  color: var(--playground-code-color, inherit);
+  font-family: var(--playground-code-font, inherit);
+  font-size: var(--playground-code-size, inherit);
+  line-height: var(--playground-code-line-height, inherit);
+}
+
+.python-playground__figure .CodeMirror-lines {
+  padding-top: var(--playground-code-padding-top, 0.5rem);
+  padding-bottom: var(--playground-code-padding-bottom, 0.5rem);
+}
+
+.python-playground__figure .CodeMirror-gutters {
+  border: 0;
+  background: var(--playground-gutter-background, transparent);
+}
+
+.python-playground__figure .CodeMirror-linenumber {
+  padding-right: var(--playground-line-padding-right, 1rem);
+  color: var(--playground-line-color, currentColor);
+  font-family: var(--playground-line-font, inherit);
+  font-size: var(--playground-line-size, inherit);
+}
+
+.python-playground__figure .CodeMirror-selected {
+  background: rgba(127, 127, 127, 0.25);
+}
+
+/* The editable area occupies the actual Rouge block generated from Markdown. */
+.python-playground .CodeMirror {
+  height: auto;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent !important;
+  color: var(--playground-code-color, inherit);
+  font-family: var(--playground-code-font, inherit);
+  font-size: var(--playground-code-size, inherit);
+  line-height: var(--playground-code-line-height, inherit);
+}
+
+.python-playground .CodeMirror-lines {
+  padding: 0;
+}
+
+.python-playground .CodeMirror-gutters {
+  border: 0;
+  background: transparent !important;
+}
+
+.python-playground .CodeMirror-gutter {
+  min-width: var(--playground-gutter-width, auto);
+}
+
+.python-playground .CodeMirror-linenumber {
+  padding-left: var(--playground-line-padding-left, 0.3rem);
+  padding-right: var(--playground-line-padding-right, 1rem);
+  color: var(--playground-line-color, currentColor);
+  font-family: var(--playground-line-font, inherit);
+  font-size: var(--playground-line-size, inherit);
+}
+
+.python-playground .CodeMirror-selected {
+  background: rgba(127, 127, 127, 0.25);
+}
+
+.python-playground .python-playground__output {
+  display: block;
+  box-sizing: border-box;
+  height: auto;
+  min-height: 3.25rem;
+  margin: 0;
+  padding: 0.85rem;
+  overflow: auto;
+  border: 1px solid #30363d;
+  border-radius: 0.5rem;
+  background: #010409;
+  color: #c9d1d9;
+  font: 0.95rem/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  min-height: calc(1.55em + 1.7rem + 2px);
+}
