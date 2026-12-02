@@ -2,7 +2,10 @@
 title: "Hello, World!"
 date: 2026-10-01 12:00:00 +0100
 categories: [General]
-tags: [hello-world, python]
+tags: [python]
+image:
+  path: /assets/img/posts/hello-world/hello-world.jpg
+  alt: hello-world.jpg
 ---
 
 After tweaking this site for a while, it's time to put something on it. Hi, I'm Gabriele: a Computer Engineering MSc student at the University of Bologna, currently studying at TUM.
