@@ -5,7 +5,6 @@ categories: [Personal Journey]
 tags: [aws, cloud, certification]
 image:
   path: /assets/img/posts/aws-saa/aws-saa-badge.png
-  alt: AWS Certified Solutions Architect - Associate
 ---
 
 At [Cloud Native Days 2026](https://cloudnativedaysitaly.org/), I had a small but useful realization: I was interested in cloud computing, but I knew surprisingly little about it. That was my cue to stop just being curious and start learning how cloud systems are actually put together.
