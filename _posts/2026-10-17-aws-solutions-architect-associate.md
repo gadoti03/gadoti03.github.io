@@ -1,7 +1,7 @@
 ---
 title: "My AWS Solutions Architect Associate Journey"
 date: 2026-10-17 12:00:00 +0200
-categories: [Cloud, AWS]
+categories: [Personal Journey]
 tags: [aws, cloud, certification]
 image:
   path: /assets/img/posts/aws-saa/aws-saa-badge.png
